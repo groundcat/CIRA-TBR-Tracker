@@ -1,70 +1,77 @@
 {
-  "generated_at": "2026-12-10T08:23:02.123779+00:00",
-  "total_sessions": 34,
+  "generated_at": "2026-12-17T00:58:21.667864+00:00",
+  "total_sessions": 35,
   "last_1_session": {
     "label": "Last Session",
     "session_count": 1,
     "date_range": {
-      "from": "2026-12-09",
-      "to": "2026-12-09"
+      "from": "2026-12-16",
+      "to": "2026-12-16"
     },
-    "total_domains_registered": 302,
-    "avg_domains_per_session": 302.0,
-    "min_domains_in_session": 302,
-    "max_domains_in_session": 302,
+    "total_domains_registered": 264,
+    "avg_domains_per_session": 264.0,
+    "min_domains_in_session": 264,
+    "max_domains_in_session": 264,
     "stdev_domains_per_session": 0,
-    "unique_registrars": 7,
-    "avg_registrars_per_session": 7,
-    "market_concentration_hhi": 3740.0,
+    "unique_registrars": 8,
+    "avg_registrars_per_session": 8,
+    "market_concentration_hhi": 3876.0,
     "registrar_breakdown": {
       "WHC Online Solutions Inc.": {
-        "domain_count": 160,
-        "market_share_pct": 52.98,
+        "domain_count": 146,
+        "market_share_pct": 55.3,
         "sessions_active": 1,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 11316.3
+        "capture_latency_mean_of_means_ms": 10256.2
       },
       "BareMetal.com inc": {
-        "domain_count": 88,
-        "market_share_pct": 29.14,
+        "domain_count": 72,
+        "market_share_pct": 27.27,
         "sessions_active": 1,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 12414.2
+        "capture_latency_mean_of_means_ms": 9478.2
       },
       "Webnames.ca Inc.": {
-        "domain_count": 18,
-        "market_share_pct": 5.96,
+        "domain_count": 15,
+        "market_share_pct": 5.68,
         "sessions_active": 1,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 96495.4
+        "capture_latency_mean_of_means_ms": 158152.4
       },
       "Register.ca Inc.": {
-        "domain_count": 16,
-        "market_share_pct": 5.3,
+        "domain_count": 13,
+        "market_share_pct": 4.92,
         "sessions_active": 1,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 4236.7
+        "capture_latency_mean_of_means_ms": 7416.6
+      },
+      "MyID.ca INC.": {
+        "domain_count": 10,
+        "market_share_pct": 3.79,
+        "sessions_active": 1,
+        "session_presence_pct": 100.0,
+        "capture_latency_mean_of_means_ms": 65531.2
       },
       "8648255 CANADA LTD. O/A Dynadot LLC": {
-        "domain_count": 11,
-        "market_share_pct": 3.64,
+        "domain_count": 4,
+        "market_share_pct": 1.52,
         "sessions_active": 1,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 98909.6
+        "capture_latency_mean_of_means_ms": 42101.5
+      },
+      "DomainePlus.com (3612040 CANADA inc.)": {
+        "domain_count": 2,
+        "market_share_pct": 0.76,
+        "sessions_active": 1,
+        "session_presence_pct": 100.0,
+        "capture_latency_mean_of_means_ms": 813.5
       },
       "Grape Inc.": {
-        "domain_count": 8,
-        "market_share_pct": 2.65,
+        "domain_count": 2,
+        "market_share_pct": 0.76,
         "sessions_active": 1,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 2734.1
-      },
-      "FastWebServer Internet Services Inc.": {
-        "domain_count": 1,
-        "market_share_pct": 0.33,
-        "sessions_active": 1,
-        "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 5003
+        "capture_latency_mean_of_means_ms": 7605
       }
     }
   },
@@ -72,87 +79,80 @@
     "label": "Last 4 Sessions",
     "session_count": 4,
     "date_range": {
-      "from": "2026-11-18",
-      "to": "2026-12-09"
+      "from": "2026-11-25",
+      "to": "2026-12-16"
     },
-    "total_domains_registered": 1329,
-    "avg_domains_per_session": 332.2,
-    "min_domains_in_session": 287,
+    "total_domains_registered": 1306,
+    "avg_domains_per_session": 326.5,
+    "min_domains_in_session": 264,
     "max_domains_in_session": 385,
-    "stdev_domains_per_session": 45.7,
-    "unique_registrars": 10,
-    "avg_registrars_per_session": 8,
-    "market_concentration_hhi": 4124.3,
+    "stdev_domains_per_session": 54.0,
+    "unique_registrars": 9,
+    "avg_registrars_per_session": 7.5,
+    "market_concentration_hhi": 4470.2,
     "registrar_breakdown": {
       "WHC Online Solutions Inc.": {
-        "domain_count": 760,
-        "market_share_pct": 57.19,
+        "domain_count": 801,
+        "market_share_pct": 61.33,
         "sessions_active": 4,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 12593.7
+        "capture_latency_mean_of_means_ms": 12930.0
       },
       "BareMetal.com inc": {
-        "domain_count": 378,
-        "market_share_pct": 28.44,
+        "domain_count": 339,
+        "market_share_pct": 25.96,
         "sessions_active": 4,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 12564.7
-      },
-      "Webnames.ca Inc.": {
-        "domain_count": 61,
-        "market_share_pct": 4.59,
-        "sessions_active": 4,
-        "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 92548.9
+        "capture_latency_mean_of_means_ms": 11624.6
       },
       "Register.ca Inc.": {
-        "domain_count": 45,
-        "market_share_pct": 3.39,
+        "domain_count": 48,
+        "market_share_pct": 3.68,
         "sessions_active": 4,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 2343.9
+        "capture_latency_mean_of_means_ms": 3506.4
       },
-      "Grape Inc.": {
-        "domain_count": 31,
-        "market_share_pct": 2.33,
+      "Webnames.ca Inc.": {
+        "domain_count": 44,
+        "market_share_pct": 3.37,
         "sessions_active": 4,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 1943.7
+        "capture_latency_mean_of_means_ms": 84299.3
       },
       "MyID.ca INC.": {
         "domain_count": 28,
-        "market_share_pct": 2.11,
+        "market_share_pct": 2.14,
         "sessions_active": 3,
         "session_presence_pct": 75.0,
-        "capture_latency_mean_of_means_ms": 3308.4
+        "capture_latency_mean_of_means_ms": 23806.8
       },
-      "8648255 CANADA LTD. O/A Dynadot LLC": {
-        "domain_count": 20,
-        "market_share_pct": 1.5,
+      "Grape Inc.": {
+        "domain_count": 25,
+        "market_share_pct": 1.91,
         "sessions_active": 4,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 75866.1
+        "capture_latency_mean_of_means_ms": 3312.2
       },
-      "easyDNS Technologies Inc.": {
-        "domain_count": 2,
-        "market_share_pct": 0.15,
-        "sessions_active": 1,
-        "session_presence_pct": 25.0,
-        "capture_latency_mean_of_means_ms": 10307.5
-      },
-      "FastWebServer Internet Services Inc.": {
-        "domain_count": 2,
-        "market_share_pct": 0.15,
-        "sessions_active": 2,
-        "session_presence_pct": 50.0,
-        "capture_latency_mean_of_means_ms": 2537.5
+      "8648255 CANADA LTD. O/A Dynadot LLC": {
+        "domain_count": 17,
+        "market_share_pct": 1.3,
+        "sessions_active": 4,
+        "session_presence_pct": 100.0,
+        "capture_latency_mean_of_means_ms": 63453.0
       },
       "DomainePlus.com (3612040 CANADA inc.)": {
-        "domain_count": 2,
-        "market_share_pct": 0.15,
+        "domain_count": 3,
+        "market_share_pct": 0.23,
         "sessions_active": 2,
         "session_presence_pct": 50.0,
-        "capture_latency_mean_of_means_ms": 313.5
+        "capture_latency_mean_of_means_ms": 564.8
+      },
+      "FastWebServer Internet Services Inc.": {
+        "domain_count": 1,
+        "market_share_pct": 0.08,
+        "sessions_active": 1,
+        "session_presence_pct": 25.0,
+        "capture_latency_mean_of_means_ms": 5003
       }
     }
   },
@@ -160,80 +160,73 @@
     "label": "Last ~6 Months (26 Weeks)",
     "session_count": 25,
     "date_range": {
-      "from": "2026-06-17",
-      "to": "2026-12-09"
+      "from": "2026-06-24",
+      "to": "2026-12-16"
     },
-    "total_domains_registered": 7367,
-    "avg_domains_per_session": 294.7,
+    "total_domains_registered": 7406,
+    "avg_domains_per_session": 296.2,
     "min_domains_in_session": 182,
     "max_domains_in_session": 454,
-    "stdev_domains_per_session": 58.8,
+    "stdev_domains_per_session": 57.4,
     "unique_registrars": 13,
-    "avg_registrars_per_session": 8.7,
-    "market_concentration_hhi": 4131.0,
+    "avg_registrars_per_session": 8.6,
+    "market_concentration_hhi": 4121.0,
     "registrar_breakdown": {
       "WHC Online Solutions Inc.": {
-        "domain_count": 4284,
-        "market_share_pct": 58.15,
+        "domain_count": 4296,
+        "market_share_pct": 58.01,
         "sessions_active": 25,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 12004.7
+        "capture_latency_mean_of_means_ms": 12017.3
       },
       "BareMetal.com inc": {
-        "domain_count": 1946,
-        "market_share_pct": 26.42,
+        "domain_count": 1964,
+        "market_share_pct": 26.52,
         "sessions_active": 25,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 15242.6
+        "capture_latency_mean_of_means_ms": 15128.7
       },
       "Webnames.ca Inc.": {
-        "domain_count": 359,
-        "market_share_pct": 4.87,
+        "domain_count": 371,
+        "market_share_pct": 5.01,
         "sessions_active": 25,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 103397.2
+        "capture_latency_mean_of_means_ms": 106326.4
       },
       "MyID.ca INC.": {
-        "domain_count": 279,
-        "market_share_pct": 3.79,
+        "domain_count": 274,
+        "market_share_pct": 3.7,
         "sessions_active": 23,
         "session_presence_pct": 92.0,
-        "capture_latency_mean_of_means_ms": 12942.9
+        "capture_latency_mean_of_means_ms": 15639.3
       },
       "Register.ca Inc.": {
-        "domain_count": 223,
-        "market_share_pct": 3.03,
+        "domain_count": 229,
+        "market_share_pct": 3.09,
         "sessions_active": 25,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 2880.6
+        "capture_latency_mean_of_means_ms": 3066.7
       },
       "8648255 CANADA LTD. O/A Dynadot LLC": {
         "domain_count": 119,
-        "market_share_pct": 1.62,
+        "market_share_pct": 1.61,
         "sessions_active": 23,
         "session_presence_pct": 92.0,
-        "capture_latency_mean_of_means_ms": 59685.7
+        "capture_latency_mean_of_means_ms": 60454.2
       },
       "Grape Inc.": {
-        "domain_count": 91,
-        "market_share_pct": 1.24,
+        "domain_count": 89,
+        "market_share_pct": 1.2,
         "sessions_active": 20,
         "session_presence_pct": 80.0,
-        "capture_latency_mean_of_means_ms": 3086.2
+        "capture_latency_mean_of_means_ms": 3402.7
       },
       "DomainePlus.com (3612040 CANADA inc.)": {
         "domain_count": 21,
-        "market_share_pct": 0.29,
+        "market_share_pct": 0.28,
         "sessions_active": 14,
         "session_presence_pct": 56.0,
-        "capture_latency_mean_of_means_ms": 3365.5
-      },
-      "Namespro Solutions Inc.": {
-        "domain_count": 11,
-        "market_share_pct": 0.15,
-        "sessions_active": 8,
-        "session_presence_pct": 32.0,
-        "capture_latency_mean_of_means_ms": 25808.1
+        "capture_latency_mean_of_means_ms": 3337.1
       },
       "FastWebServer Internet Services Inc.": {
         "domain_count": 10,
@@ -249,6 +242,13 @@
         "session_presence_pct": 32.0,
         "capture_latency_mean_of_means_ms": 601.1
       },
+      "Namespro Solutions Inc.": {
+        "domain_count": 9,
+        "market_share_pct": 0.12,
+        "sessions_active": 7,
+        "session_presence_pct": 28.0,
+        "capture_latency_mean_of_means_ms": 28178.9
+      },
       "CanSpace Solutions Inc.": {
         "domain_count": 8,
         "market_share_pct": 0.11,
@@ -258,7 +258,7 @@
       },
       "easyDNS Technologies Inc.": {
         "domain_count": 7,
-        "market_share_pct": 0.1,
+        "market_share_pct": 0.09,
         "sessions_active": 6,
         "session_presence_pct": 24.0,
         "capture_latency_mean_of_means_ms": 6412.1
@@ -267,218 +267,218 @@
   },
   "last_52_weeks": {
     "label": "Last 52 Weeks",
-    "session_count": 34,
+    "session_count": 35,
     "date_range": {
       "from": "2026-04-15",
-      "to": "2026-12-09"
+      "to": "2026-12-16"
     },
-    "total_domains_registered": 9336,
-    "avg_domains_per_session": 274.6,
+    "total_domains_registered": 9600,
+    "avg_domains_per_session": 274.3,
     "min_domains_in_session": 166,
     "max_domains_in_session": 454,
-    "stdev_domains_per_session": 64.2,
+    "stdev_domains_per_session": 63.3,
     "unique_registrars": 13,
     "avg_registrars_per_session": 8.8,
-    "market_concentration_hhi": 4204.6,
+    "market_concentration_hhi": 4194.7,
     "registrar_breakdown": {
       "WHC Online Solutions Inc.": {
-        "domain_count": 5527,
-        "market_share_pct": 59.2,
-        "sessions_active": 34,
+        "domain_count": 5673,
+        "market_share_pct": 59.09,
+        "sessions_active": 35,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 11472.0
+        "capture_latency_mean_of_means_ms": 11437.3
       },
       "BareMetal.com inc": {
-        "domain_count": 2382,
-        "market_share_pct": 25.51,
-        "sessions_active": 34,
+        "domain_count": 2454,
+        "market_share_pct": 25.56,
+        "sessions_active": 35,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 14282.9
+        "capture_latency_mean_of_means_ms": 14145.6
       },
       "Webnames.ca Inc.": {
-        "domain_count": 432,
-        "market_share_pct": 4.63,
-        "sessions_active": 34,
+        "domain_count": 447,
+        "market_share_pct": 4.66,
+        "sessions_active": 35,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 98757.4
+        "capture_latency_mean_of_means_ms": 100454.4
       },
       "MyID.ca INC.": {
-        "domain_count": 376,
-        "market_share_pct": 4.03,
-        "sessions_active": 31,
-        "session_presence_pct": 91.2,
-        "capture_latency_mean_of_means_ms": 13067.1
+        "domain_count": 386,
+        "market_share_pct": 4.02,
+        "sessions_active": 32,
+        "session_presence_pct": 91.4,
+        "capture_latency_mean_of_means_ms": 14706.6
       },
       "Register.ca Inc.": {
-        "domain_count": 260,
-        "market_share_pct": 2.78,
-        "sessions_active": 31,
-        "session_presence_pct": 91.2,
-        "capture_latency_mean_of_means_ms": 2935.8
+        "domain_count": 273,
+        "market_share_pct": 2.84,
+        "sessions_active": 32,
+        "session_presence_pct": 91.4,
+        "capture_latency_mean_of_means_ms": 3075.8
       },
       "8648255 CANADA LTD. O/A Dynadot LLC": {
-        "domain_count": 138,
+        "domain_count": 142,
         "market_share_pct": 1.48,
-        "sessions_active": 30,
-        "session_presence_pct": 88.2,
-        "capture_latency_mean_of_means_ms": 52830.1
+        "sessions_active": 31,
+        "session_presence_pct": 88.6,
+        "capture_latency_mean_of_means_ms": 52484.0
       },
       "Grape Inc.": {
-        "domain_count": 107,
-        "market_share_pct": 1.15,
-        "sessions_active": 28,
-        "session_presence_pct": 82.4,
-        "capture_latency_mean_of_means_ms": 2531.4
+        "domain_count": 109,
+        "market_share_pct": 1.14,
+        "sessions_active": 29,
+        "session_presence_pct": 82.9,
+        "capture_latency_mean_of_means_ms": 2706.3
       },
       "DomainePlus.com (3612040 CANADA inc.)": {
-        "domain_count": 36,
-        "market_share_pct": 0.39,
-        "sessions_active": 22,
-        "session_presence_pct": 64.7,
-        "capture_latency_mean_of_means_ms": 3040.1
+        "domain_count": 38,
+        "market_share_pct": 0.4,
+        "sessions_active": 23,
+        "session_presence_pct": 65.7,
+        "capture_latency_mean_of_means_ms": 2943.3
       },
       "Namespro Solutions Inc.": {
         "domain_count": 23,
-        "market_share_pct": 0.25,
+        "market_share_pct": 0.24,
         "sessions_active": 13,
-        "session_presence_pct": 38.2,
+        "session_presence_pct": 37.1,
         "capture_latency_mean_of_means_ms": 24380.5
       },
       "PlanetHoster": {
         "domain_count": 20,
         "market_share_pct": 0.21,
         "sessions_active": 14,
-        "session_presence_pct": 41.2,
+        "session_presence_pct": 40.0,
         "capture_latency_mean_of_means_ms": 1166.9
       },
       "easyDNS Technologies Inc.": {
         "domain_count": 15,
         "market_share_pct": 0.16,
         "sessions_active": 11,
-        "session_presence_pct": 32.4,
+        "session_presence_pct": 31.4,
         "capture_latency_mean_of_means_ms": 10176.0
       },
       "CanSpace Solutions Inc.": {
         "domain_count": 10,
-        "market_share_pct": 0.11,
+        "market_share_pct": 0.1,
         "sessions_active": 8,
-        "session_presence_pct": 23.5,
+        "session_presence_pct": 22.9,
         "capture_latency_mean_of_means_ms": 63125.8
       },
       "FastWebServer Internet Services Inc.": {
         "domain_count": 10,
-        "market_share_pct": 0.11,
+        "market_share_pct": 0.1,
         "sessions_active": 9,
-        "session_presence_pct": 26.5,
+        "session_presence_pct": 25.7,
         "capture_latency_mean_of_means_ms": 2644.5
       }
     }
   },
   "all_time": {
     "label": "All Time",
-    "session_count": 34,
+    "session_count": 35,
     "date_range": {
       "from": "2026-04-15",
-      "to": "2026-12-09"
+      "to": "2026-12-16"
     },
-    "total_domains_registered": 9336,
-    "avg_domains_per_session": 274.6,
+    "total_domains_registered": 9600,
+    "avg_domains_per_session": 274.3,
     "min_domains_in_session": 166,
     "max_domains_in_session": 454,
-    "stdev_domains_per_session": 64.2,
+    "stdev_domains_per_session": 63.3,
     "unique_registrars": 13,
     "avg_registrars_per_session": 8.8,
-    "market_concentration_hhi": 4204.6,
+    "market_concentration_hhi": 4194.7,
     "registrar_breakdown": {
       "WHC Online Solutions Inc.": {
-        "domain_count": 5527,
-        "market_share_pct": 59.2,
-        "sessions_active": 34,
+        "domain_count": 5673,
+        "market_share_pct": 59.09,
+        "sessions_active": 35,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 11472.0
+        "capture_latency_mean_of_means_ms": 11437.3
       },
       "BareMetal.com inc": {
-        "domain_count": 2382,
-        "market_share_pct": 25.51,
-        "sessions_active": 34,
+        "domain_count": 2454,
+        "market_share_pct": 25.56,
+        "sessions_active": 35,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 14282.9
+        "capture_latency_mean_of_means_ms": 14145.6
       },
       "Webnames.ca Inc.": {
-        "domain_count": 432,
-        "market_share_pct": 4.63,
-        "sessions_active": 34,
+        "domain_count": 447,
+        "market_share_pct": 4.66,
+        "sessions_active": 35,
         "session_presence_pct": 100.0,
-        "capture_latency_mean_of_means_ms": 98757.4
+        "capture_latency_mean_of_means_ms": 100454.4
       },
       "MyID.ca INC.": {
-        "domain_count": 376,
-        "market_share_pct": 4.03,
-        "sessions_active": 31,
-        "session_presence_pct": 91.2,
-        "capture_latency_mean_of_means_ms": 13067.1
+        "domain_count": 386,
+        "market_share_pct": 4.02,
+        "sessions_active": 32,
+        "session_presence_pct": 91.4,
+        "capture_latency_mean_of_means_ms": 14706.6
       },
       "Register.ca Inc.": {
-        "domain_count": 260,
-        "market_share_pct": 2.78,
-        "sessions_active": 31,
-        "session_presence_pct": 91.2,
-        "capture_latency_mean_of_means_ms": 2935.8
+        "domain_count": 273,
+        "market_share_pct": 2.84,
+        "sessions_active": 32,
+        "session_presence_pct": 91.4,
+        "capture_latency_mean_of_means_ms": 3075.8
       },
       "8648255 CANADA LTD. O/A Dynadot LLC": {
-        "domain_count": 138,
+        "domain_count": 142,
         "market_share_pct": 1.48,
-        "sessions_active": 30,
-        "session_presence_pct": 88.2,
-        "capture_latency_mean_of_means_ms": 52830.1
+        "sessions_active": 31,
+        "session_presence_pct": 88.6,
+        "capture_latency_mean_of_means_ms": 52484.0
       },
       "Grape Inc.": {
-        "domain_count": 107,
-        "market_share_pct": 1.15,
-        "sessions_active": 28,
-        "session_presence_pct": 82.4,
-        "capture_latency_mean_of_means_ms": 2531.4
+        "domain_count": 109,
+        "market_share_pct": 1.14,
+        "sessions_active": 29,
+        "session_presence_pct": 82.9,
+        "capture_latency_mean_of_means_ms": 2706.3
       },
       "DomainePlus.com (3612040 CANADA inc.)": {
-        "domain_count": 36,
-        "market_share_pct": 0.39,
-        "sessions_active": 22,
-        "session_presence_pct": 64.7,
-        "capture_latency_mean_of_means_ms": 3040.1
+        "domain_count": 38,
+        "market_share_pct": 0.4,
+        "sessions_active": 23,
+        "session_presence_pct": 65.7,
+        "capture_latency_mean_of_means_ms": 2943.3
       },
       "Namespro Solutions Inc.": {
         "domain_count": 23,
-        "market_share_pct": 0.25,
+        "market_share_pct": 0.24,
         "sessions_active": 13,
-        "session_presence_pct": 38.2,
+        "session_presence_pct": 37.1,
         "capture_latency_mean_of_means_ms": 24380.5
       },
       "PlanetHoster": {
         "domain_count": 20,
         "market_share_pct": 0.21,
         "sessions_active": 14,
-        "session_presence_pct": 41.2,
+        "session_presence_pct": 40.0,
         "capture_latency_mean_of_means_ms": 1166.9
       },
       "easyDNS Technologies Inc.": {
         "domain_count": 15,
         "market_share_pct": 0.16,
         "sessions_active": 11,
-        "session_presence_pct": 32.4,
+        "session_presence_pct": 31.4,
         "capture_latency_mean_of_means_ms": 10176.0
       },
       "CanSpace Solutions Inc.": {
         "domain_count": 10,
-        "market_share_pct": 0.11,
+        "market_share_pct": 0.1,
         "sessions_active": 8,
-        "session_presence_pct": 23.5,
+        "session_presence_pct": 22.9,
         "capture_latency_mean_of_means_ms": 63125.8
       },
       "FastWebServer Internet Services Inc.": {
         "domain_count": 10,
-        "market_share_pct": 0.11,
+        "market_share_pct": 0.1,
         "sessions_active": 9,
-        "session_presence_pct": 26.5,
+        "session_presence_pct": 25.7,
         "capture_latency_mean_of_means_ms": 2644.5
       }
     }
@@ -486,109 +486,109 @@
   "by_year": {
     "2026": {
       "label": "Year 2026",
-      "session_count": 34,
+      "session_count": 35,
       "date_range": {
         "from": "2026-04-15",
-        "to": "2026-12-09"
+        "to": "2026-12-16"
       },
-      "total_domains_registered": 9336,
-      "avg_domains_per_session": 274.6,
+      "total_domains_registered": 9600,
+      "avg_domains_per_session": 274.3,
       "min_domains_in_session": 166,
       "max_domains_in_session": 454,
-      "stdev_domains_per_session": 64.2,
+      "stdev_domains_per_session": 63.3,
       "unique_registrars": 13,
       "avg_registrars_per_session": 8.8,
-      "market_concentration_hhi": 4204.6,
+      "market_concentration_hhi": 4194.7,
       "registrar_breakdown": {
         "WHC Online Solutions Inc.": {
-          "domain_count": 5527,
-          "market_share_pct": 59.2,
-          "sessions_active": 34,
+          "domain_count": 5673,
+          "market_share_pct": 59.09,
+          "sessions_active": 35,
           "session_presence_pct": 100.0,
-          "capture_latency_mean_of_means_ms": 11472.0
+          "capture_latency_mean_of_means_ms": 11437.3
         },
         "BareMetal.com inc": {
-          "domain_count": 2382,
-          "market_share_pct": 25.51,
-          "sessions_active": 34,
+          "domain_count": 2454,
+          "market_share_pct": 25.56,
+          "sessions_active": 35,
           "session_presence_pct": 100.0,
-          "capture_latency_mean_of_means_ms": 14282.9
+          "capture_latency_mean_of_means_ms": 14145.6
         },
         "Webnames.ca Inc.": {
-          "domain_count": 432,
-          "market_share_pct": 4.63,
-          "sessions_active": 34,
+          "domain_count": 447,
+          "market_share_pct": 4.66,
+          "sessions_active": 35,
           "session_presence_pct": 100.0,
-          "capture_latency_mean_of_means_ms": 98757.4
+          "capture_latency_mean_of_means_ms": 100454.4
         },
         "MyID.ca INC.": {
-          "domain_count": 376,
-          "market_share_pct": 4.03,
-          "sessions_active": 31,
-          "session_presence_pct": 91.2,
-          "capture_latency_mean_of_means_ms": 13067.1
+          "domain_count": 386,
+          "market_share_pct": 4.02,
+          "sessions_active": 32,
+          "session_presence_pct": 91.4,
+          "capture_latency_mean_of_means_ms": 14706.6
         },
         "Register.ca Inc.": {
-          "domain_count": 260,
-          "market_share_pct": 2.78,
-          "sessions_active": 31,
-          "session_presence_pct": 91.2,
-          "capture_latency_mean_of_means_ms": 2935.8
+          "domain_count": 273,
+          "market_share_pct": 2.84,
+          "sessions_active": 32,
+          "session_presence_pct": 91.4,
+          "capture_latency_mean_of_means_ms": 3075.8
         },
         "8648255 CANADA LTD. O/A Dynadot LLC": {
-          "domain_count": 138,
+          "domain_count": 142,
           "market_share_pct": 1.48,
-          "sessions_active": 30,
-          "session_presence_pct": 88.2,
-          "capture_latency_mean_of_means_ms": 52830.1
+          "sessions_active": 31,
+          "session_presence_pct": 88.6,
+          "capture_latency_mean_of_means_ms": 52484.0
         },
         "Grape Inc.": {
-          "domain_count": 107,
-          "market_share_pct": 1.15,
-          "sessions_active": 28,
-          "session_presence_pct": 82.4,
-          "capture_latency_mean_of_means_ms": 2531.4
+          "domain_count": 109,
+          "market_share_pct": 1.14,
+          "sessions_active": 29,
+          "session_presence_pct": 82.9,
+          "capture_latency_mean_of_means_ms": 2706.3
         },
         "DomainePlus.com (3612040 CANADA inc.)": {
-          "domain_count": 36,
-          "market_share_pct": 0.39,
-          "sessions_active": 22,
-          "session_presence_pct": 64.7,
-          "capture_latency_mean_of_means_ms": 3040.1
+          "domain_count": 38,
+          "market_share_pct": 0.4,
+          "sessions_active": 23,
+          "session_presence_pct": 65.7,
+          "capture_latency_mean_of_means_ms": 2943.3
         },
         "Namespro Solutions Inc.": {
           "domain_count": 23,
-          "market_share_pct": 0.25,
+          "market_share_pct": 0.24,
           "sessions_active": 13,
-          "session_presence_pct": 38.2,
+          "session_presence_pct": 37.1,
           "capture_latency_mean_of_means_ms": 24380.5
         },
         "PlanetHoster": {
           "domain_count": 20,
           "market_share_pct": 0.21,
           "sessions_active": 14,
-          "session_presence_pct": 41.2,
+          "session_presence_pct": 40.0,
           "capture_latency_mean_of_means_ms": 1166.9
         },
         "easyDNS Technologies Inc.": {
           "domain_count": 15,
           "market_share_pct": 0.16,
           "sessions_active": 11,
-          "session_presence_pct": 32.4,
+          "session_presence_pct": 31.4,
           "capture_latency_mean_of_means_ms": 10176.0
         },
         "CanSpace Solutions Inc.": {
           "domain_count": 10,
-          "market_share_pct": 0.11,
+          "market_share_pct": 0.1,
           "sessions_active": 8,
-          "session_presence_pct": 23.5,
+          "session_presence_pct": 22.9,
           "capture_latency_mean_of_means_ms": 63125.8
         },
         "FastWebServer Internet Services Inc.": {
           "domain_count": 10,
-          "market_share_pct": 0.11,
+          "market_share_pct": 0.1,
           "sessions_active": 9,
-          "session_presence_pct": 26.5,
+          "session_presence_pct": 25.7,
           "capture_latency_mean_of_means_ms": 2644.5
         }
       }
@@ -1385,74 +1385,81 @@
     },
     "2026-12": {
       "label": "Month 2026-12",
-      "session_count": 2,
+      "session_count": 3,
       "date_range": {
         "from": "2026-12-02",
-        "to": "2026-12-09"
+        "to": "2026-12-16"
       },
-      "total_domains_registered": 687,
-      "avg_domains_per_session": 343.5,
-      "min_domains_in_session": 302,
+      "total_domains_registered": 951,
+      "avg_domains_per_session": 317.0,
+      "min_domains_in_session": 264,
       "max_domains_in_session": 385,
-      "stdev_domains_per_session": 58.7,
-      "unique_registrars": 8,
-      "avg_registrars_per_session": 7,
-      "market_concentration_hhi": 4580.7,
+      "stdev_domains_per_session": 61.9,
+      "unique_registrars": 9,
+      "avg_registrars_per_session": 7.3,
+      "market_concentration_hhi": 4372.6,
       "registrar_breakdown": {
         "WHC Online Solutions Inc.": {
-          "domain_count": 427,
-          "market_share_pct": 62.15,
-          "sessions_active": 2,
+          "domain_count": 573,
+          "market_share_pct": 60.25,
+          "sessions_active": 3,
           "session_presence_pct": 100.0,
-          "capture_latency_mean_of_means_ms": 13139.8
+          "capture_latency_mean_of_means_ms": 12178.6
         },
         "BareMetal.com inc": {
-          "domain_count": 180,
-          "market_share_pct": 26.2,
-          "sessions_active": 2,
+          "domain_count": 252,
+          "market_share_pct": 26.5,
+          "sessions_active": 3,
           "session_presence_pct": 100.0,
-          "capture_latency_mean_of_means_ms": 12135.9
+          "capture_latency_mean_of_means_ms": 11250.0
         },
         "Register.ca Inc.": {
-          "domain_count": 25,
-          "market_share_pct": 3.64,
-          "sessions_active": 2,
+          "domain_count": 38,
+          "market_share_pct": 4.0,
+          "sessions_active": 3,
           "session_presence_pct": 100.0,
-          "capture_latency_mean_of_means_ms": 2263.4
+          "capture_latency_mean_of_means_ms": 3981.1
         },
         "Webnames.ca Inc.": {
-          "domain_count": 23,
-          "market_share_pct": 3.35,
-          "sessions_active": 2,
+          "domain_count": 38,
+          "market_share_pct": 4.0,
+          "sessions_active": 3,
           "session_presence_pct": 100.0,
-          "capture_latency_mean_of_means_ms": 79605.1
-        },
-        "Grape Inc.": {
-          "domain_count": 12,
-          "market_share_pct": 1.75,
-          "sessions_active": 2,
-          "session_presence_pct": 100.0,
-          "capture_latency_mean_of_means_ms": 1418.1
-        },
-        "8648255 CANADA LTD. O/A Dynadot LLC": {
-          "domain_count": 12,
-          "market_share_pct": 1.75,
-          "sessions_active": 2,
-          "session_presence_pct": 100.0,
-          "capture_latency_mean_of_means_ms": 103384.3
+          "capture_latency_mean_of_means_ms": 105787.5
         },
         "MyID.ca INC.": {
-          "domain_count": 7,
-          "market_share_pct": 1.02,
+          "domain_count": 17,
+          "market_share_pct": 1.79,
+          "sessions_active": 2,
+          "session_presence_pct": 66.7,
+          "capture_latency_mean_of_means_ms": 34974.7
+        },
+        "8648255 CANADA LTD. O/A Dynadot LLC": {
+          "domain_count": 16,
+          "market_share_pct": 1.68,
+          "sessions_active": 3,
+          "session_presence_pct": 100.0,
+          "capture_latency_mean_of_means_ms": 82956.7
+        },
+        "Grape Inc.": {
+          "domain_count": 14,
+          "market_share_pct": 1.47,
+          "sessions_active": 3,
+          "session_presence_pct": 100.0,
+          "capture_latency_mean_of_means_ms": 3480.4
+        },
+        "DomainePlus.com (3612040 CANADA inc.)": {
+          "domain_count": 2,
+          "market_share_pct": 0.21,
           "sessions_active": 1,
-          "session_presence_pct": 50.0,
-          "capture_latency_mean_of_means_ms": 4418.1
+          "session_presence_pct": 33.3,
+          "capture_latency_mean_of_means_ms": 813.5
         },
         "FastWebServer Internet Services Inc.": {
           "domain_count": 1,
-          "market_share_pct": 0.15,
+          "market_share_pct": 0.11,
           "sessions_active": 1,
-          "session_presence_pct": 50.0,
+          "session_presence_pct": 33.3,
           "capture_latency_mean_of_means_ms": 5003
         }
       }
@@ -6325,6 +6332,139 @@
         "172": 2,
         "177": 1,
         "182": 1
+      }
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "release_timestamp": "2026-12-16T19:00:00.000Z",
+      "domains_released": 264,
+      "domains_registered": 264,
+      "registration_rate_pct": 100.0,
+      "unique_registrars": 8,
+      "capture_latency_min_ms": 5,
+      "capture_latency_median_ms": 10767,
+      "capture_latency_mean_ms": 20792.0,
+      "capture_latency_p95_ms": 76749,
+      "capture_latency_max_ms": 604899,
+      "session_duration_ms": 604894,
+      "market_concentration_hhi": 3876.0,
+      "top_registrar": "WHC Online Solutions Inc.",
+      "registrar_breakdown": {
+        "WHC Online Solutions Inc.": {
+          "domain_count": 146,
+          "market_share_pct": 55.3,
+          "capture_latency_min_ms": 5,
+          "capture_latency_median_ms": 10676,
+          "capture_latency_mean_ms": 10256.2,
+          "capture_latency_p95_ms": 16840,
+          "capture_latency_max_ms": 18112,
+          "capture_latency_stdev_ms": 4889.5
+        },
+        "BareMetal.com inc": {
+          "domain_count": 72,
+          "market_share_pct": 27.27,
+          "capture_latency_min_ms": 40,
+          "capture_latency_median_ms": 10907,
+          "capture_latency_mean_ms": 9478.2,
+          "capture_latency_p95_ms": 16497,
+          "capture_latency_max_ms": 16653,
+          "capture_latency_stdev_ms": 5306.9
+        },
+        "Webnames.ca Inc.": {
+          "domain_count": 15,
+          "market_share_pct": 5.68,
+          "capture_latency_min_ms": 4979,
+          "capture_latency_median_ms": 180946,
+          "capture_latency_mean_ms": 158152.4,
+          "capture_latency_p95_ms": 246149,
+          "capture_latency_max_ms": 246149,
+          "capture_latency_stdev_ms": 70817.6
+        },
+        "Register.ca Inc.": {
+          "domain_count": 13,
+          "market_share_pct": 4.92,
+          "capture_latency_min_ms": 9,
+          "capture_latency_median_ms": 9990,
+          "capture_latency_mean_ms": 7416.6,
+          "capture_latency_p95_ms": 15065,
+          "capture_latency_max_ms": 15065,
+          "capture_latency_stdev_ms": 4439.3
+        },
+        "MyID.ca INC.": {
+          "domain_count": 10,
+          "market_share_pct": 3.79,
+          "capture_latency_min_ms": 35,
+          "capture_latency_median_ms": 5840,
+          "capture_latency_mean_ms": 65531.2,
+          "capture_latency_p95_ms": 604899,
+          "capture_latency_max_ms": 604899,
+          "capture_latency_stdev_ms": 189546.5
+        },
+        "8648255 CANADA LTD. O/A Dynadot LLC": {
+          "domain_count": 4,
+          "market_share_pct": 1.52,
+          "capture_latency_min_ms": 5950,
+          "capture_latency_median_ms": 42853,
+          "capture_latency_mean_ms": 42101.5,
+          "capture_latency_p95_ms": 76749,
+          "capture_latency_max_ms": 76749,
+          "capture_latency_stdev_ms": 29264.2
+        },
+        "DomainePlus.com (3612040 CANADA inc.)": {
+          "domain_count": 2,
+          "market_share_pct": 0.76,
+          "capture_latency_min_ms": 121,
+          "capture_latency_median_ms": 813,
+          "capture_latency_mean_ms": 813.5,
+          "capture_latency_p95_ms": 1506,
+          "capture_latency_max_ms": 1506,
+          "capture_latency_stdev_ms": 979.3
+        },
+        "Grape Inc.": {
+          "domain_count": 2,
+          "market_share_pct": 0.76,
+          "capture_latency_min_ms": 4971,
+          "capture_latency_median_ms": 7605,
+          "capture_latency_mean_ms": 7605,
+          "capture_latency_p95_ms": 10239,
+          "capture_latency_max_ms": 10239,
+          "capture_latency_stdev_ms": 3725.0
+        }
+      },
+      "timing_distribution_by_second": {
+        "0": 20,
+        "1": 7,
+        "4": 14,
+        "5": 42,
+        "6": 14,
+        "7": 3,
+        "9": 10,
+        "10": 31,
+        "11": 27,
+        "12": 12,
+        "14": 8,
+        "15": 28,
+        "16": 23,
+        "17": 6,
+        "18": 1,
+        "25": 1,
+        "37": 1,
+        "48": 1,
+        "75": 1,
+        "76": 1,
+        "135": 1,
+        "140": 1,
+        "165": 1,
+        "175": 1,
+        "180": 1,
+        "190": 1,
+        "196": 1,
+        "201": 1,
+        "206": 1,
+        "211": 1,
+        "216": 1,
+        "246": 1,
+        "604": 1
       }
     }
   }
