@@ -1,0 +1,1441 @@
+{
+  "domains": [
+    {
+      "domainName": "seawolf.ca",
+      "registrarName": "Grape Inc.",
+      "timestamp": "2026-12-23T19:00:00.063Z"
+    },
+    {
+      "domainName": "tbr.ca",
+      "registrarName": "Register.ca Inc.",
+      "timestamp": "2026-12-23T19:00:00.070Z"
+    },
+    {
+      "domainName": "pipes.ca",
+      "registrarName": "Grape Inc.",
+      "timestamp": "2026-12-23T19:00:00.087Z"
+    },
+    {
+      "domainName": "mgd.ca",
+      "registrarName": "Register.ca Inc.",
+      "timestamp": "2026-12-23T19:00:00.087Z"
+    },
+    {
+      "domainName": "trueway.ca",
+      "registrarName": "Grape Inc.",
+      "timestamp": "2026-12-23T19:00:00.118Z"
+    },
+    {
+      "domainName": "annamalaicanada.ca",
+      "registrarName": "Register.ca Inc.",
+      "timestamp": "2026-12-23T19:00:00.132Z"
+    },
+    {
+      "domainName": "brandagency.ca",
+      "registrarName": "Register.ca Inc.",
+      "timestamp": "2026-12-23T19:00:00.137Z"
+    },
+    {
+      "domainName": "rle.ca",
+      "registrarName": "Grape Inc.",
+      "timestamp": "2026-12-23T19:00:00.144Z"
+    },
+    {
+      "domainName": "jnl.ca",
+      "registrarName": "FastWebServer Internet Services Inc.",
+      "timestamp": "2026-12-23T19:00:00.175Z"
+    },
+    {
+      "domainName": "innocente.ca",
+      "registrarName": "Register.ca Inc.",
+      "timestamp": "2026-12-23T19:00:00.179Z"
+    },
+    {
+      "domainName": "jatt.ca",
+      "registrarName": "Grape Inc.",
+      "timestamp": "2026-12-23T19:00:00.238Z"
+    },
+    {
+      "domainName": "commercialmovers.ca",
+      "registrarName": "Grape Inc.",
+      "timestamp": "2026-12-23T19:00:00.251Z"
+    },
+    {
+      "domainName": "matteos-ristorante.ca",
+      "registrarName": "Register.ca Inc.",
+      "timestamp": "2026-12-23T19:00:00.255Z"
+    },
+    {
+      "domainName": "bravestudy.ca",
+      "registrarName": "Register.ca Inc.",
+      "timestamp": "2026-12-23T19:00:00.270Z"
+    },
+    {
+      "domainName": "imex.ca",
+      "registrarName": "Grape Inc.",
+      "timestamp": "2026-12-23T19:00:00.272Z"
+    },
+    {
+      "domainName": "ttcan.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:00.453Z"
+    },
+    {
+      "domainName": "paternity.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:00.493Z"
+    },
+    {
+      "domainName": "cariboo-agricultural-research.ca",
+      "registrarName": "MyID.ca INC.",
+      "timestamp": "2026-12-23T19:00:00.512Z"
+    },
+    {
+      "domainName": "pbscu.ca",
+      "registrarName": "Grape Inc.",
+      "timestamp": "2026-12-23T19:00:00.548Z"
+    },
+    {
+      "domainName": "integrativescience.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:00.554Z"
+    },
+    {
+      "domainName": "cbrmtenants.ca",
+      "registrarName": "MyID.ca INC.",
+      "timestamp": "2026-12-23T19:00:00.557Z"
+    },
+    {
+      "domainName": "904.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:00.560Z"
+    },
+    {
+      "domainName": "nwhp.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:00.575Z"
+    },
+    {
+      "domainName": "phnompenhrestaurant.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:00.576Z"
+    },
+    {
+      "domainName": "recoveryforall.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:00.577Z"
+    },
+    {
+      "domainName": "lepleinsud.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:00.580Z"
+    },
+    {
+      "domainName": "thescatteredpelican.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:00.580Z"
+    },
+    {
+      "domainName": "culturehubpc.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:00.581Z"
+    },
+    {
+      "domainName": "fwssc.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:00.582Z"
+    },
+    {
+      "domainName": "housecat.ca",
+      "registrarName": "Register.ca Inc.",
+      "timestamp": "2026-12-23T19:00:00.588Z"
+    },
+    {
+      "domainName": "cutthecheese.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:00.610Z"
+    },
+    {
+      "domainName": "branca.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:00.611Z"
+    },
+    {
+      "domainName": "laboheme.ca",
+      "registrarName": "Register.ca Inc.",
+      "timestamp": "2026-12-23T19:00:00.622Z"
+    },
+    {
+      "domainName": "fso.ca",
+      "registrarName": "PlanetHoster",
+      "timestamp": "2026-12-23T19:00:00.622Z"
+    },
+    {
+      "domainName": "stjameschurch.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:00.657Z"
+    },
+    {
+      "domainName": "marbek.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:00.831Z"
+    },
+    {
+      "domainName": "fourrureslord.ca",
+      "registrarName": "MyID.ca INC.",
+      "timestamp": "2026-12-23T19:00:01.340Z"
+    },
+    {
+      "domainName": "huy.ca",
+      "registrarName": "MyID.ca INC.",
+      "timestamp": "2026-12-23T19:00:01.343Z"
+    },
+    {
+      "domainName": "cafeboise.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.455Z"
+    },
+    {
+      "domainName": "netinc.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:01.480Z"
+    },
+    {
+      "domainName": "thebeautyhousesalon.ca",
+      "registrarName": "Grape Inc.",
+      "timestamp": "2026-12-23T19:00:01.512Z"
+    },
+    {
+      "domainName": "indigenousculinary.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.557Z"
+    },
+    {
+      "domainName": "thestandardcafe.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.580Z"
+    },
+    {
+      "domainName": "eastviewrv.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.584Z"
+    },
+    {
+      "domainName": "saigonlotustoronto.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.649Z"
+    },
+    {
+      "domainName": "westonfoodscanada.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:01.690Z"
+    },
+    {
+      "domainName": "acfairbankconsulting.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.712Z"
+    },
+    {
+      "domainName": "guiho.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.729Z"
+    },
+    {
+      "domainName": "donnybrookfair.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.729Z"
+    },
+    {
+      "domainName": "canadianlinelogistics.ca",
+      "registrarName": "8648255 CANADA LTD. O/A Dynadot LLC",
+      "timestamp": "2026-12-23T19:00:01.747Z"
+    },
+    {
+      "domainName": "grozepa.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.747Z"
+    },
+    {
+      "domainName": "crrrc.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.813Z"
+    },
+    {
+      "domainName": "baysvilleriverfront.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:01.874Z"
+    },
+    {
+      "domainName": "wellgot.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:01.888Z"
+    },
+    {
+      "domainName": "nwk.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.928Z"
+    },
+    {
+      "domainName": "qlinkwe.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:01.965Z"
+    },
+    {
+      "domainName": "parvafabrica.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:01.982Z"
+    },
+    {
+      "domainName": "smartn.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:01.986Z"
+    },
+    {
+      "domainName": "ruse.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:02.453Z"
+    },
+    {
+      "domainName": "soleilsalonandspa.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:02.481Z"
+    },
+    {
+      "domainName": "uov.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:02.703Z"
+    },
+    {
+      "domainName": "lactose.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:02.741Z"
+    },
+    {
+      "domainName": "dingwallmedicalclinic.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:02.776Z"
+    },
+    {
+      "domainName": "ascarienoteca.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.131Z"
+    },
+    {
+      "domainName": "thaaa.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.256Z"
+    },
+    {
+      "domainName": "pabloscalgary.ca",
+      "registrarName": "Grape Inc.",
+      "timestamp": "2026-12-23T19:00:05.284Z"
+    },
+    {
+      "domainName": "job-link.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.393Z"
+    },
+    {
+      "domainName": "mybrookfield.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.468Z"
+    },
+    {
+      "domainName": "worldwideexpress.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.505Z"
+    },
+    {
+      "domainName": "adorapanorama.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:05.533Z"
+    },
+    {
+      "domainName": "caperradio.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.568Z"
+    },
+    {
+      "domainName": "samairakitchen.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.588Z"
+    },
+    {
+      "domainName": "onrouleauquebec.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.588Z"
+    },
+    {
+      "domainName": "proteininnovations.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.592Z"
+    },
+    {
+      "domainName": "reseaumateriauxquebec.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.595Z"
+    },
+    {
+      "domainName": "7mx.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:05.598Z"
+    },
+    {
+      "domainName": "kingsbiryani.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:05.600Z"
+    },
+    {
+      "domainName": "cliniquemedicalecentreville.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:05.603Z"
+    },
+    {
+      "domainName": "shareyourvoice.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.605Z"
+    },
+    {
+      "domainName": "abbotsfordkarate.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:05.635Z"
+    },
+    {
+      "domainName": "tasmaniangravel.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:05.640Z"
+    },
+    {
+      "domainName": "digitalcrossing.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:05.668Z"
+    },
+    {
+      "domainName": "mealtime.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:05.893Z"
+    },
+    {
+      "domainName": "poukham.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:06.049Z"
+    },
+    {
+      "domainName": "weddinganniversarygiftsbyyear.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.330Z"
+    },
+    {
+      "domainName": "thespicesisters.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:06.334Z"
+    },
+    {
+      "domainName": "cafezauq.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:06.339Z"
+    },
+    {
+      "domainName": "lamano.ca",
+      "registrarName": "MyID.ca INC.",
+      "timestamp": "2026-12-23T19:00:06.350Z"
+    },
+    {
+      "domainName": "cannabiscookingcompany.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.374Z"
+    },
+    {
+      "domainName": "svtcanada.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.377Z"
+    },
+    {
+      "domainName": "exlhomes.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:06.410Z"
+    },
+    {
+      "domainName": "spikesports.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:06.415Z"
+    },
+    {
+      "domainName": "skillsinternational.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.470Z"
+    },
+    {
+      "domainName": "abfundspublicschools.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.470Z"
+    },
+    {
+      "domainName": "limeapple.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:06.574Z"
+    },
+    {
+      "domainName": "thesoupcan.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.686Z"
+    },
+    {
+      "domainName": "reheart.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.709Z"
+    },
+    {
+      "domainName": "lehideout.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.720Z"
+    },
+    {
+      "domainName": "shopcravings.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:06.757Z"
+    },
+    {
+      "domainName": "riverrelations.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.886Z"
+    },
+    {
+      "domainName": "wyeth.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.897Z"
+    },
+    {
+      "domainName": "southendguelph.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:06.915Z"
+    },
+    {
+      "domainName": "lpevents.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:07.041Z"
+    },
+    {
+      "domainName": "qwater.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:07.123Z"
+    },
+    {
+      "domainName": "itno.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:07.174Z"
+    },
+    {
+      "domainName": "ontheedgecoffee.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:07.521Z"
+    },
+    {
+      "domainName": "blackframestudios.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:07.718Z"
+    },
+    {
+      "domainName": "kinetixdigital.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:07.757Z"
+    },
+    {
+      "domainName": "cloudninebeauty.ca",
+      "registrarName": "8648255 CANADA LTD. O/A Dynadot LLC",
+      "timestamp": "2026-12-23T19:00:07.840Z"
+    },
+    {
+      "domainName": "essentialshoodieofficial.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:08.197Z"
+    },
+    {
+      "domainName": "iristechnologies.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.140Z"
+    },
+    {
+      "domainName": "zorba.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.474Z"
+    },
+    {
+      "domainName": "theprague.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.510Z"
+    },
+    {
+      "domainName": "stoneinnovation.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:10.549Z"
+    },
+    {
+      "domainName": "primepeptides.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.582Z"
+    },
+    {
+      "domainName": "hamiltonroofing.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.598Z"
+    },
+    {
+      "domainName": "shopacrylic.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:10.600Z"
+    },
+    {
+      "domainName": "devereux.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.601Z"
+    },
+    {
+      "domainName": "hypernova.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.602Z"
+    },
+    {
+      "domainName": "calgarybookkeeping.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.602Z"
+    },
+    {
+      "domainName": "trueflow.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.608Z"
+    },
+    {
+      "domainName": "bestaccounting.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:10.614Z"
+    },
+    {
+      "domainName": "zuzu.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.614Z"
+    },
+    {
+      "domainName": "helpclean.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:10.617Z"
+    },
+    {
+      "domainName": "prenuplaw.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:10.617Z"
+    },
+    {
+      "domainName": "werth.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.644Z"
+    },
+    {
+      "domainName": "topvalue.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:10.686Z"
+    },
+    {
+      "domainName": "sledstroller.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:10.910Z"
+    },
+    {
+      "domainName": "dannyautoglass.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:11.068Z"
+    },
+    {
+      "domainName": "urbannailbar.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:11.365Z"
+    },
+    {
+      "domainName": "selkirkmotel.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:11.388Z"
+    },
+    {
+      "domainName": "vada.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:11.390Z"
+    },
+    {
+      "domainName": "eliteasphaltinc.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:11.428Z"
+    },
+    {
+      "domainName": "douilletteetbassinette.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:11.432Z"
+    },
+    {
+      "domainName": "kyah.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:11.482Z"
+    },
+    {
+      "domainName": "accesssolutions.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:11.591Z"
+    },
+    {
+      "domainName": "hitcase.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:11.686Z"
+    },
+    {
+      "domainName": "realestateai.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:11.739Z"
+    },
+    {
+      "domainName": "alexandraetnicolas.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:11.813Z"
+    },
+    {
+      "domainName": "stemlab.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:11.940Z"
+    },
+    {
+      "domainName": "ppcwinnipeg.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:11.960Z"
+    },
+    {
+      "domainName": "kababandkarahipoint.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:11.984Z"
+    },
+    {
+      "domainName": "formblocks.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.097Z"
+    },
+    {
+      "domainName": "arrowvw.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:12.138Z"
+    },
+    {
+      "domainName": "sundreminorhockey.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.143Z"
+    },
+    {
+      "domainName": "temiskamingpowersports.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.145Z"
+    },
+    {
+      "domainName": "strategies360.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.713Z"
+    },
+    {
+      "domainName": "heatpumpshalifax.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.715Z"
+    },
+    {
+      "domainName": "windshieldquotes.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.746Z"
+    },
+    {
+      "domainName": "realmoneyblackjack.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:12.796Z"
+    },
+    {
+      "domainName": "downtownxray.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.798Z"
+    },
+    {
+      "domainName": "slowburn.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:12.800Z"
+    },
+    {
+      "domainName": "dyna-crete.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.803Z"
+    },
+    {
+      "domainName": "samanthabell.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.807Z"
+    },
+    {
+      "domainName": "winnipegweed.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.861Z"
+    },
+    {
+      "domainName": "atzaffran.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.863Z"
+    },
+    {
+      "domainName": "payible.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:12.932Z"
+    },
+    {
+      "domainName": "doggycare.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:00:14.533Z"
+    },
+    {
+      "domainName": "vitel.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:14.563Z"
+    },
+    {
+      "domainName": "receiptbank.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:14.613Z"
+    },
+    {
+      "domainName": "danielrenaud.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:14.617Z"
+    },
+    {
+      "domainName": "restaurantdelparadiso.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:14.649Z"
+    },
+    {
+      "domainName": "ivapeyyc.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:14.650Z"
+    },
+    {
+      "domainName": "gosmartlearning.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:14.902Z"
+    },
+    {
+      "domainName": "630spadina.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.152Z"
+    },
+    {
+      "domainName": "brentwoodbakery.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.285Z"
+    },
+    {
+      "domainName": "asfgymnastics.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.402Z"
+    },
+    {
+      "domainName": "ledonerlaval.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.484Z"
+    },
+    {
+      "domainName": "obeypoke.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.489Z"
+    },
+    {
+      "domainName": "cardioc2.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.520Z"
+    },
+    {
+      "domainName": "syncopation.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:15.571Z"
+    },
+    {
+      "domainName": "yukonprovisions.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.622Z"
+    },
+    {
+      "domainName": "cutiepatootiegrooming.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.622Z"
+    },
+    {
+      "domainName": "ram4change.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.623Z"
+    },
+    {
+      "domainName": "pengajiancalgary.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.625Z"
+    },
+    {
+      "domainName": "soifetfringale.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.631Z"
+    },
+    {
+      "domainName": "collectivemedia.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:15.635Z"
+    },
+    {
+      "domainName": "getsmartforms.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:15.639Z"
+    },
+    {
+      "domainName": "junkaid.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.639Z"
+    },
+    {
+      "domainName": "directwine.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:15.639Z"
+    },
+    {
+      "domainName": "youthmedispa.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:15.640Z"
+    },
+    {
+      "domainName": "appa-aapa.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.657Z"
+    },
+    {
+      "domainName": "dremanonsevigny.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.664Z"
+    },
+    {
+      "domainName": "xylitol.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:15.664Z"
+    },
+    {
+      "domainName": "kingswayfood.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:15.679Z"
+    },
+    {
+      "domainName": "flaneuse.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:15.694Z"
+    },
+    {
+      "domainName": "luxuryapartment.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:15.935Z"
+    },
+    {
+      "domainName": "allweatherexterior.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:16.087Z"
+    },
+    {
+      "domainName": "rpasquebec.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:16.355Z"
+    },
+    {
+      "domainName": "politicaldigest.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:16.403Z"
+    },
+    {
+      "domainName": "gosecurity.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:16.449Z"
+    },
+    {
+      "domainName": "ourturn.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:16.492Z"
+    },
+    {
+      "domainName": "ecoledemusiquearchambault.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:16.494Z"
+    },
+    {
+      "domainName": "sandpiperenergysolutions.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:16.499Z"
+    },
+    {
+      "domainName": "plmcs.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:16.556Z"
+    },
+    {
+      "domainName": "shoptemu.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:16.607Z"
+    },
+    {
+      "domainName": "royaleyyc.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:16.757Z"
+    },
+    {
+      "domainName": "helennailspa.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:16.831Z"
+    },
+    {
+      "domainName": "sofiacigars.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:16.950Z"
+    },
+    {
+      "domainName": "sageclan.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:16.980Z"
+    },
+    {
+      "domainName": "aiphone.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:16.981Z"
+    },
+    {
+      "domainName": "limitlesswebdesign.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:16.983Z"
+    },
+    {
+      "domainName": "localblinds.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:17.088Z"
+    },
+    {
+      "domainName": "ratetherecord.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:17.150Z"
+    },
+    {
+      "domainName": "sixpaque.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.161Z"
+    },
+    {
+      "domainName": "jtechautomotive.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.161Z"
+    },
+    {
+      "domainName": "thekhokha.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.283Z"
+    },
+    {
+      "domainName": "southislandroyals.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.513Z"
+    },
+    {
+      "domainName": "alloimmo.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.675Z"
+    },
+    {
+      "domainName": "variables.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.730Z"
+    },
+    {
+      "domainName": "corearch.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.735Z"
+    },
+    {
+      "domainName": "propertyindex.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.761Z"
+    },
+    {
+      "domainName": "adass2022.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:17.813Z"
+    },
+    {
+      "domainName": "manhunt.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:17.814Z"
+    },
+    {
+      "domainName": "thehunterhouse.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.821Z"
+    },
+    {
+      "domainName": "fedynak.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.823Z"
+    },
+    {
+      "domainName": "escanapplianceservices.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.882Z"
+    },
+    {
+      "domainName": "thegrazinggoat.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.892Z"
+    },
+    {
+      "domainName": "localstore.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:17.947Z"
+    },
+    {
+      "domainName": "fchl.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:19.579Z"
+    },
+    {
+      "domainName": "integralaw.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:19.629Z"
+    },
+    {
+      "domainName": "dennisofoakville.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:19.634Z"
+    },
+    {
+      "domainName": "wwwairbnb.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:19.666Z"
+    },
+    {
+      "domainName": "danfield.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:19.666Z"
+    },
+    {
+      "domainName": "cheerfulchatterplaycafe.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:19.945Z"
+    },
+    {
+      "domainName": "firmo.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.163Z"
+    },
+    {
+      "domainName": "briandennis.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.300Z"
+    },
+    {
+      "domainName": "extendicareassist.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.505Z"
+    },
+    {
+      "domainName": "forgeperformance.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.505Z"
+    },
+    {
+      "domainName": "globalvets.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.528Z"
+    },
+    {
+      "domainName": "cardealradar.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.548Z"
+    },
+    {
+      "domainName": "nastya.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:20.594Z"
+    },
+    {
+      "domainName": "jfauto.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.633Z"
+    },
+    {
+      "domainName": "petitsminous.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.639Z"
+    },
+    {
+      "domainName": "sandstonecentre.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.640Z"
+    },
+    {
+      "domainName": "frankfurtgermany.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.642Z"
+    },
+    {
+      "domainName": "glass8.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.643Z"
+    },
+    {
+      "domainName": "impnorth.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:20.650Z"
+    },
+    {
+      "domainName": "hot107.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:20.662Z"
+    },
+    {
+      "domainName": "yohachisushi.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.665Z"
+    },
+    {
+      "domainName": "allezlesbleus.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.670Z"
+    },
+    {
+      "domainName": "diysupply.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:20.686Z"
+    },
+    {
+      "domainName": "jointgenesis.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:20.697Z"
+    },
+    {
+      "domainName": "lawclerk.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:20.701Z"
+    },
+    {
+      "domainName": "snoopi.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:21.411Z"
+    },
+    {
+      "domainName": "hdmi.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:21.467Z"
+    },
+    {
+      "domainName": "elorexa.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:21.502Z"
+    },
+    {
+      "domainName": "teafreakfineteas.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:21.562Z"
+    },
+    {
+      "domainName": "urbexbc.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:21.584Z"
+    },
+    {
+      "domainName": "corrals.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:21.584Z"
+    },
+    {
+      "domainName": "kobesushi.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:21.621Z"
+    },
+    {
+      "domainName": "thirdspacecafe.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:21.635Z"
+    },
+    {
+      "domainName": "businessolutions.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:21.762Z"
+    },
+    {
+      "domainName": "aiminsurancebrokers.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:21.774Z"
+    },
+    {
+      "domainName": "skunkstuff.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:21.846Z"
+    },
+    {
+      "domainName": "saltydogbagels.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:21.876Z"
+    },
+    {
+      "domainName": "nuccia.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:21.934Z"
+    },
+    {
+      "domainName": "choreographer.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:21.994Z"
+    },
+    {
+      "domainName": "juh.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:21.995Z"
+    },
+    {
+      "domainName": "studpoker.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:21.997Z"
+    },
+    {
+      "domainName": "inglewoodnaturepress.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:22.026Z"
+    },
+    {
+      "domainName": "quoidenoeuf.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:22.096Z"
+    },
+    {
+      "domainName": "studiocanoo.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:22.160Z"
+    },
+    {
+      "domainName": "kingdomflooring.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:22.177Z"
+    },
+    {
+      "domainName": "torontogetaway.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:22.179Z"
+    },
+    {
+      "domainName": "jumpsuit.ca",
+      "registrarName": "WHC Online Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:22.299Z"
+    },
+    {
+      "domainName": "sweetgrassbistro.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:22.826Z"
+    },
+    {
+      "domainName": "ccph21.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:22.827Z"
+    },
+    {
+      "domainName": "englishbulldog.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:00:24.767Z"
+    },
+    {
+      "domainName": "omgfoods.ca",
+      "registrarName": "BareMetal.com inc",
+      "timestamp": "2026-12-23T19:00:25.175Z"
+    },
+    {
+      "domainName": "vapps.ca",
+      "registrarName": "Namespro Solutions Inc.",
+      "timestamp": "2026-12-23T19:00:27.116Z"
+    },
+    {
+      "domainName": "gotv.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:00:39.914Z"
+    },
+    {
+      "domainName": "localowned.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:00:49.974Z"
+    },
+    {
+      "domainName": "identifier.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:00:55.150Z"
+    },
+    {
+      "domainName": "carriagehousedundalk.ca",
+      "registrarName": "8648255 CANADA LTD. O/A Dynadot LLC",
+      "timestamp": "2026-12-23T19:01:00.614Z"
+    },
+    {
+      "domainName": "ecto.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:01:20.459Z"
+    },
+    {
+      "domainName": "chkor.ca",
+      "registrarName": "8648255 CANADA LTD. O/A Dynadot LLC",
+      "timestamp": "2026-12-23T19:01:26.747Z"
+    },
+    {
+      "domainName": "uniquers.ca",
+      "registrarName": "8648255 CANADA LTD. O/A Dynadot LLC",
+      "timestamp": "2026-12-23T19:01:32.572Z"
+    },
+    {
+      "domainName": "looky.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:01:35.737Z"
+    },
+    {
+      "domainName": "mycam.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:01:40.762Z"
+    },
+    {
+      "domainName": "spiritguide.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:01:55.843Z"
+    },
+    {
+      "domainName": "rrcc.ca",
+      "registrarName": "8648255 CANADA LTD. O/A Dynadot LLC",
+      "timestamp": "2026-12-23T19:02:08.851Z"
+    },
+    {
+      "domainName": "spouts.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:02:16.198Z"
+    },
+    {
+      "domainName": "kohsamui.ca",
+      "registrarName": "8648255 CANADA LTD. O/A Dynadot LLC",
+      "timestamp": "2026-12-23T19:02:29.932Z"
+    },
+    {
+      "domainName": "paigow.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:02:36.434Z"
+    },
+    {
+      "domainName": "bridgetohome.ca",
+      "registrarName": "8648255 CANADA LTD. O/A Dynadot LLC",
+      "timestamp": "2026-12-23T19:02:45.800Z"
+    },
+    {
+      "domainName": "toolboxes.ca",
+      "registrarName": "Webnames.ca Inc.",
+      "timestamp": "2026-12-23T19:02:51.658Z"
+    }
+  ],
+  "numberOfDomainNames": 287,
+  "releaseDate": "2026-12-23T19:00:00.000Z"
+}
