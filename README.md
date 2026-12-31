@@ -3,7 +3,7 @@
 > Automated archive and analytics for CIRA **To-Be-Released (TBR)** `.CA` domain
 > drop sessions. Updated every **Wednesday ≈ 19:30 UTC** via GitHub Actions.
 
-**Last updated:** 2026-12-23 &nbsp;|&nbsp; **Total sessions tracked:** 36
+**Last updated:** 2026-12-31 &nbsp;|&nbsp; **Total sessions tracked:** 37
 
 ---
 
@@ -19,73 +19,80 @@ Capture latency is measured from the official session open at **19:00:00.000 UTC
 
 ## Last Session
 
-- **Date:** 2026-12-23
-- **Domains released:** 287
-- **Domains registered:** 287
+- **Date:** 2026-12-30
+- **Domains released:** 396
+- **Domains registered:** 396
 - **Registration rate:** 100.0%
-- **Unique registrars:** 10
-- **Session duration:** 171,595 ms
-- **Market concentration (HHI):** 3,576.1
+- **Unique registrars:** 9
+- **Session duration:** 158,762 ms
+- **Market concentration (HHI):** 4,094.2
 
 **Capture latency across all registrars:**
-- Min: 63 ms | Median: 12138 ms | Mean: 16415.7 ms | P95: 49974 ms | Max: 171658 ms
+- Min: 10 ms | Median: 15694 ms | Mean: 17312.6 ms | P95: 31802 ms | Max: 158772 ms
 
 **Per-registrar latency breakdown:**
 
 | Registrar | Domains | Min (ms) | Median (ms) | Mean (ms) | P95 (ms) | Max (ms) | StdDev (ms) |
 |-----------|--------:|---------:|------------:|----------:|---------:|---------:|------------:|
-| WHC Online Solutions Inc. | 131 | 493 | 12798 | 12045.7 | 21934 | 22299 | 6889.2 |
-| BareMetal.com inc | 109 | 453 | 11984 | 12375.2 | 22026 | 25175 | 6878.9 |
-| Webnames.ca Inc. | 12 | 14533 | 88098 | 86785.8 | 171658 | 171658 | 51588.6 |
-| Grape Inc. | 10 | 63 | 244 | 851.7 | 5284 | 5284 | 1615.7 |
-| Register.ca Inc. | 9 | 70 | 179 | 260 | 622 | 622 | 207.0 |
-| 8648255 CANADA LTD. O/A Dynadot LLC | 8 | 1747 | 89659 | 86762.9 | 165800 | 165800 | 61158.6 |
-| MyID.ca INC. | 5 | 512 | 1340 | 2020.4 | 6350 | 6350 | 2453.8 |
-| FastWebServer Internet Services Inc. | 1 | 175 | 175 | 175 | 175 | 175 | 0 |
-| PlanetHoster | 1 | 622 | 622 | 622 | 622 | 622 | 0 |
-| Namespro Solutions Inc. | 1 | 27116 | 27116 | 27116 | 27116 | 27116 | 0 |
+| WHC Online Solutions Inc. | 219 | 10 | 13599 | 13275.8 | 25181 | 26057 | 7661.6 |
+| BareMetal.com inc | 125 | 49 | 20097 | 18060.4 | 31800 | 35154 | 10123.6 |
+| Grape Inc. | 18 | 88 | 5396 | 4571.7 | 15124 | 15124 | 4552.3 |
+| Register.ca Inc. | 13 | 279 | 5651 | 5848.9 | 15084 | 15084 | 4846.2 |
+| 8648255 CANADA LTD. O/A Dynadot LLC | 7 | 1480 | 75117 | 63401.7 | 97425 | 97425 | 34540.7 |
+| Webnames.ca Inc. | 7 | 4961 | 25230 | 49898.3 | 121611 | 121611 | 44487.1 |
+| Namespro Solutions Inc. | 5 | 136270 | 147771 | 147671.2 | 158772 | 158772 | 8856.3 |
+| FastWebServer Internet Services Inc. | 1 | 492 | 492 | 492 | 492 | 492 | 0 |
+| MyID.ca INC. | 1 | 559 | 559 | 559 | 559 | 559 | 0 |
 
 **Timing distribution (captures by second offset from 19:00:00 UTC):**
 
 | Offset (s) | Domains Captured |
 |-----------:|-----------------:|
-| +0 | 36 |
-| +1 | 22 |
-| +2 | 5 |
-| +5 | 20 |
-| +6 | 19 |
-| +7 | 7 |
+| +0 | 34 |
+| +1 | 15 |
+| +2 | 6 |
+| +3 | 1 |
+| +4 | 6 |
+| +5 | 34 |
+| +6 | 24 |
+| +7 | 8 |
 | +8 | 1 |
-| +10 | 18 |
-| +11 | 14 |
-| +12 | 15 |
-| +14 | 7 |
-| +15 | 23 |
-| +16 | 15 |
-| +17 | 17 |
-| +19 | 6 |
+| +9 | 4 |
+| +10 | 25 |
+| +11 | 15 |
+| +12 | 11 |
+| +13 | 3 |
+| +15 | 19 |
+| +16 | 28 |
+| +17 | 18 |
+| +18 | 5 |
 | +20 | 19 |
-| +21 | 16 |
-| +22 | 8 |
+| +21 | 26 |
+| +22 | 14 |
+| +23 | 7 |
 | +24 | 1 |
-| +25 | 1 |
-| +27 | 1 |
-| +39 | 1 |
-| +49 | 1 |
-| +55 | 1 |
-| +60 | 1 |
+| +25 | 16 |
+| +26 | 15 |
+| +27 | 2 |
+| +28 | 1 |
+| +30 | 9 |
+| +31 | 11 |
+| +32 | 3 |
+| +33 | 1 |
+| +35 | 1 |
+| +64 | 1 |
+| +75 | 1 |
+| +76 | 1 |
 | +80 | 1 |
 | +86 | 1 |
-| +92 | 1 |
-| +95 | 1 |
-| +100 | 1 |
-| +115 | 1 |
-| +128 | 1 |
+| +91 | 1 |
+| +97 | 1 |
+| +121 | 1 |
 | +136 | 1 |
-| +149 | 1 |
-| +156 | 1 |
-| +165 | 1 |
-| +171 | 1 |
+| +142 | 1 |
+| +147 | 1 |
+| +153 | 1 |
+| +158 | 1 |
 
 ![Last Session Market Share](charts/last_session_market_share.png)
 
@@ -105,26 +112,26 @@ Capture latency is measured from the official session open at **19:00:00.000 UTC
 
 ### Last 4 Sessions
 
-- **Sessions covered:** 4  (2026-12-02 → 2026-12-23)
-- **Total domains registered:** 1,238
-- **Avg domains/session:** 309.5
+- **Sessions covered:** 4  (2026-12-09 → 2026-12-30)
+- **Total domains registered:** 1,249
+- **Avg domains/session:** 312.2
 - **Unique registrars (ever active):** 11
-- **Avg registrars/session:** 8
-- **Market concentration HHI:** 4,126.0
+- **Avg registrars/session:** 8.5
+- **Market concentration HHI:** 3,804.7
 
 | Registrar | Domains | Share | Sessions Active | Mean Latency (ms) |
 |-----------|--------:|------:|----------------:|------------------:|
-| WHC Online Solutions Inc. | 704 | 56.87% | 4 | 12145.4 |
-| BareMetal.com inc | 361 | 29.16% | 4 | 11531.3 |
-| Webnames.ca Inc. | 50 | 4.04% | 4 | 101037.1 |
-| Register.ca Inc. | 47 | 3.8% | 4 | 3050.8 |
-| Grape Inc. | 24 | 1.94% | 4 | 2823.2 |
-| 8648255 CANADA LTD. O/A Dynadot LLC | 24 | 1.94% | 4 | 83908.2 |
-| MyID.ca INC. | 22 | 1.78% | 3 | 23989.9 |
-| FastWebServer Internet Services Inc. | 2 | 0.16% | 2 | 2589 |
+| WHC Online Solutions Inc. | 656 | 52.52% | 4 | 11723.5 |
+| BareMetal.com inc | 394 | 31.55% | 4 | 13082.0 |
+| Webnames.ca Inc. | 52 | 4.16% | 4 | 97833.0 |
+| Register.ca Inc. | 51 | 4.08% | 4 | 4440.6 |
+| Grape Inc. | 38 | 3.04% | 4 | 3940.6 |
+| 8648255 CANADA LTD. O/A Dynadot LLC | 30 | 2.4% | 4 | 72793.9 |
+| MyID.ca INC. | 16 | 1.28% | 3 | 22703.5 |
+| Namespro Solutions Inc. | 6 | 0.48% | 2 | 87393.6 |
+| FastWebServer Internet Services Inc. | 3 | 0.24% | 3 | 1890 |
 | DomainePlus.com (3612040 CANADA inc.) | 2 | 0.16% | 1 | 813.5 |
 | PlanetHoster | 1 | 0.08% | 1 | 622 |
-| Namespro Solutions Inc. | 1 | 0.08% | 1 | 27116 |
 
 ![Last 4 Sessions Market Share](charts/last_4_sessions_market_share.png)
 
@@ -133,28 +140,28 @@ Capture latency is measured from the official session open at **19:00:00.000 UTC
 
 ### Last ~6 Months (26 Weeks)
 
-- **Sessions covered:** 25  (2026-07-01 → 2026-12-23)
-- **Total domains registered:** 7,484
-- **Avg domains/session:** 299.4
+- **Sessions covered:** 25  (2026-07-08 → 2026-12-30)
+- **Total domains registered:** 7,637
+- **Avg domains/session:** 305.5
 - **Unique registrars (ever active):** 13
-- **Avg registrars/session:** 8.8
-- **Market concentration HHI:** 4,066.8
+- **Avg registrars/session:** 8.6
+- **Market concentration HHI:** 4,052.3
 
 | Registrar | Domains | Share | Sessions Active | Mean Latency (ms) |
 |-----------|--------:|------:|----------------:|------------------:|
-| WHC Online Solutions Inc. | 4,285 | 57.26% | 25 | 12116.5 |
-| BareMetal.com inc | 2,030 | 27.12% | 25 | 15267.4 |
-| Webnames.ca Inc. | 376 | 5.02% | 25 | 107813.2 |
-| MyID.ca INC. | 272 | 3.63% | 23 | 15720.0 |
-| Register.ca Inc. | 232 | 3.1% | 25 | 2972.5 |
-| 8648255 CANADA LTD. O/A Dynadot LLC | 124 | 1.66% | 23 | 63604.9 |
-| Grape Inc. | 99 | 1.32% | 21 | 3281.2 |
-| DomainePlus.com (3612040 CANADA inc.) | 20 | 0.27% | 13 | 2659.3 |
-| FastWebServer Internet Services Inc. | 11 | 0.15% | 10 | 2397.6 |
-| PlanetHoster | 10 | 0.13% | 9 | 603.4 |
-| Namespro Solutions Inc. | 10 | 0.13% | 8 | 28046.1 |
-| CanSpace Solutions Inc. | 8 | 0.11% | 6 | 4225.6 |
-| easyDNS Technologies Inc. | 7 | 0.09% | 6 | 6412.1 |
+| WHC Online Solutions Inc. | 4,351 | 56.97% | 25 | 12170.7 |
+| BareMetal.com inc | 2,099 | 27.48% | 25 | 15403.2 |
+| Webnames.ca Inc. | 381 | 4.99% | 25 | 103771.9 |
+| MyID.ca INC. | 264 | 3.46% | 23 | 15583.0 |
+| Register.ca Inc. | 237 | 3.1% | 25 | 3097.4 |
+| 8648255 CANADA LTD. O/A Dynadot LLC | 126 | 1.65% | 23 | 65572.2 |
+| Grape Inc. | 114 | 1.49% | 21 | 3418.8 |
+| DomainePlus.com (3612040 CANADA inc.) | 18 | 0.24% | 12 | 1770.7 |
+| Namespro Solutions Inc. | 14 | 0.18% | 8 | 35630.0 |
+| FastWebServer Internet Services Inc. | 11 | 0.14% | 10 | 1841.8 |
+| PlanetHoster | 9 | 0.12% | 8 | 638.2 |
+| CanSpace Solutions Inc. | 7 | 0.09% | 5 | 4960.9 |
+| easyDNS Technologies Inc. | 6 | 0.08% | 5 | 7481.7 |
 
 ![Last 26 Weeks Market Share](charts/last_26_weeks_market_share.png)
 
@@ -163,27 +170,27 @@ Capture latency is measured from the official session open at **19:00:00.000 UTC
 
 ### Last 52 Weeks
 
-- **Sessions covered:** 36  (2026-04-15 → 2026-12-23)
-- **Total domains registered:** 9,887
-- **Avg domains/session:** 274.6
+- **Sessions covered:** 37  (2026-04-15 → 2026-12-30)
+- **Total domains registered:** 10,283
+- **Avg domains/session:** 277.9
 - **Unique registrars (ever active):** 13
 - **Avg registrars/session:** 8.8
-- **Market concentration HHI:** 4,166.8
+- **Market concentration HHI:** 4,161.4
 
 | Registrar | Domains | Share | Sessions Active | Mean Latency (ms) |
 |-----------|--------:|------:|----------------:|------------------:|
-| WHC Online Solutions Inc. | 5,804 | 58.7% | 36 | 11454.2 |
-| BareMetal.com inc | 2,563 | 25.92% | 36 | 14096.4 |
-| Webnames.ca Inc. | 459 | 4.64% | 36 | 100074.7 |
-| MyID.ca INC. | 391 | 3.95% | 33 | 14322.1 |
-| Register.ca Inc. | 282 | 2.85% | 33 | 2990.5 |
-| 8648255 CANADA LTD. O/A Dynadot LLC | 150 | 1.52% | 32 | 53555.2 |
-| Grape Inc. | 119 | 1.2% | 30 | 2644.5 |
-| DomainePlus.com (3612040 CANADA inc.) | 38 | 0.38% | 23 | 2943.3 |
-| Namespro Solutions Inc. | 24 | 0.24% | 14 | 24575.9 |
-| PlanetHoster | 21 | 0.21% | 15 | 1130.6 |
+| WHC Online Solutions Inc. | 6,023 | 58.57% | 37 | 11503.4 |
+| BareMetal.com inc | 2,688 | 26.14% | 37 | 14203.6 |
+| Webnames.ca Inc. | 466 | 4.53% | 37 | 98718.6 |
+| MyID.ca INC. | 392 | 3.81% | 34 | 13917.3 |
+| Register.ca Inc. | 295 | 2.87% | 34 | 3074.6 |
+| 8648255 CANADA LTD. O/A Dynadot LLC | 157 | 1.53% | 33 | 53853.6 |
+| Grape Inc. | 137 | 1.33% | 31 | 2706.7 |
+| DomainePlus.com (3612040 CANADA inc.) | 38 | 0.37% | 23 | 2943.3 |
+| Namespro Solutions Inc. | 29 | 0.28% | 15 | 32782.2 |
+| PlanetHoster | 21 | 0.2% | 15 | 1130.6 |
 | easyDNS Technologies Inc. | 15 | 0.15% | 11 | 10176.0 |
-| FastWebServer Internet Services Inc. | 11 | 0.11% | 10 | 2397.6 |
+| FastWebServer Internet Services Inc. | 12 | 0.12% | 11 | 2224.3 |
 | CanSpace Solutions Inc. | 10 | 0.1% | 8 | 63125.8 |
 
 ![Last 52 Weeks Market Share](charts/last_52_weeks_market_share.png)
@@ -193,27 +200,27 @@ Capture latency is measured from the official session open at **19:00:00.000 UTC
 
 ## All Time
 
-- **Sessions covered:** 36  (2026-04-15 → 2026-12-23)
-- **Total domains registered:** 9,887
-- **Avg domains/session:** 274.6
+- **Sessions covered:** 37  (2026-04-15 → 2026-12-30)
+- **Total domains registered:** 10,283
+- **Avg domains/session:** 277.9
 - **Unique registrars (ever active):** 13
 - **Avg registrars/session:** 8.8
-- **Market concentration HHI:** 4,166.8
+- **Market concentration HHI:** 4,161.4
 
 | Registrar | Domains | Share | Sessions Active | Mean Latency (ms) |
 |-----------|--------:|------:|----------------:|------------------:|
-| WHC Online Solutions Inc. | 5,804 | 58.7% | 36 | 11454.2 |
-| BareMetal.com inc | 2,563 | 25.92% | 36 | 14096.4 |
-| Webnames.ca Inc. | 459 | 4.64% | 36 | 100074.7 |
-| MyID.ca INC. | 391 | 3.95% | 33 | 14322.1 |
-| Register.ca Inc. | 282 | 2.85% | 33 | 2990.5 |
-| 8648255 CANADA LTD. O/A Dynadot LLC | 150 | 1.52% | 32 | 53555.2 |
-| Grape Inc. | 119 | 1.2% | 30 | 2644.5 |
-| DomainePlus.com (3612040 CANADA inc.) | 38 | 0.38% | 23 | 2943.3 |
-| Namespro Solutions Inc. | 24 | 0.24% | 14 | 24575.9 |
-| PlanetHoster | 21 | 0.21% | 15 | 1130.6 |
+| WHC Online Solutions Inc. | 6,023 | 58.57% | 37 | 11503.4 |
+| BareMetal.com inc | 2,688 | 26.14% | 37 | 14203.6 |
+| Webnames.ca Inc. | 466 | 4.53% | 37 | 98718.6 |
+| MyID.ca INC. | 392 | 3.81% | 34 | 13917.3 |
+| Register.ca Inc. | 295 | 2.87% | 34 | 3074.6 |
+| 8648255 CANADA LTD. O/A Dynadot LLC | 157 | 1.53% | 33 | 53853.6 |
+| Grape Inc. | 137 | 1.33% | 31 | 2706.7 |
+| DomainePlus.com (3612040 CANADA inc.) | 38 | 0.37% | 23 | 2943.3 |
+| Namespro Solutions Inc. | 29 | 0.28% | 15 | 32782.2 |
+| PlanetHoster | 21 | 0.2% | 15 | 1130.6 |
 | easyDNS Technologies Inc. | 15 | 0.15% | 11 | 10176.0 |
-| FastWebServer Internet Services Inc. | 11 | 0.11% | 10 | 2397.6 |
+| FastWebServer Internet Services Inc. | 12 | 0.12% | 11 | 2224.3 |
 | CanSpace Solutions Inc. | 10 | 0.1% | 8 | 63125.8 |
 
 ![All Time Market Share](charts/all_time_market_share.png)
@@ -241,27 +248,27 @@ Capture latency is measured from the official session open at **19:00:00.000 UTC
 
 ### 2026
 
-- **Sessions covered:** 36  (2026-04-15 → 2026-12-23)
-- **Total domains registered:** 9,887
-- **Avg domains/session:** 274.6
+- **Sessions covered:** 37  (2026-04-15 → 2026-12-30)
+- **Total domains registered:** 10,283
+- **Avg domains/session:** 277.9
 - **Unique registrars (ever active):** 13
 - **Avg registrars/session:** 8.8
-- **Market concentration HHI:** 4,166.8
+- **Market concentration HHI:** 4,161.4
 
 | Registrar | Domains | Share | Sessions Active | Mean Latency (ms) |
 |-----------|--------:|------:|----------------:|------------------:|
-| WHC Online Solutions Inc. | 5,804 | 58.7% | 36 | 11454.2 |
-| BareMetal.com inc | 2,563 | 25.92% | 36 | 14096.4 |
-| Webnames.ca Inc. | 459 | 4.64% | 36 | 100074.7 |
-| MyID.ca INC. | 391 | 3.95% | 33 | 14322.1 |
-| Register.ca Inc. | 282 | 2.85% | 33 | 2990.5 |
-| 8648255 CANADA LTD. O/A Dynadot LLC | 150 | 1.52% | 32 | 53555.2 |
-| Grape Inc. | 119 | 1.2% | 30 | 2644.5 |
-| DomainePlus.com (3612040 CANADA inc.) | 38 | 0.38% | 23 | 2943.3 |
-| Namespro Solutions Inc. | 24 | 0.24% | 14 | 24575.9 |
-| PlanetHoster | 21 | 0.21% | 15 | 1130.6 |
+| WHC Online Solutions Inc. | 6,023 | 58.57% | 37 | 11503.4 |
+| BareMetal.com inc | 2,688 | 26.14% | 37 | 14203.6 |
+| Webnames.ca Inc. | 466 | 4.53% | 37 | 98718.6 |
+| MyID.ca INC. | 392 | 3.81% | 34 | 13917.3 |
+| Register.ca Inc. | 295 | 2.87% | 34 | 3074.6 |
+| 8648255 CANADA LTD. O/A Dynadot LLC | 157 | 1.53% | 33 | 53853.6 |
+| Grape Inc. | 137 | 1.33% | 31 | 2706.7 |
+| DomainePlus.com (3612040 CANADA inc.) | 38 | 0.37% | 23 | 2943.3 |
+| Namespro Solutions Inc. | 29 | 0.28% | 15 | 32782.2 |
+| PlanetHoster | 21 | 0.2% | 15 | 1130.6 |
 | easyDNS Technologies Inc. | 15 | 0.15% | 11 | 10176.0 |
-| FastWebServer Internet Services Inc. | 11 | 0.11% | 10 | 2397.6 |
+| FastWebServer Internet Services Inc. | 12 | 0.12% | 11 | 2224.3 |
 | CanSpace Solutions Inc. | 10 | 0.1% | 8 | 63125.8 |
 
 ![Market share 2026](charts/year_2026_market_share.png)
@@ -461,26 +468,26 @@ Capture latency is measured from the official session open at **19:00:00.000 UTC
 
 #### 2026-12
 
-- **Sessions covered:** 4  (2026-12-02 → 2026-12-23)
-- **Total domains registered:** 1,238
-- **Avg domains/session:** 309.5
+- **Sessions covered:** 5  (2026-12-02 → 2026-12-30)
+- **Total domains registered:** 1,634
+- **Avg domains/session:** 326.8
 - **Unique registrars (ever active):** 11
-- **Avg registrars/session:** 8
-- **Market concentration HHI:** 4,126.0
+- **Avg registrars/session:** 8.2
+- **Market concentration HHI:** 4,113.6
 
 | Registrar | Domains | Share | Sessions Active | Mean Latency (ms) |
 |-----------|--------:|------:|----------------:|------------------:|
-| WHC Online Solutions Inc. | 704 | 56.87% | 4 | 12145.4 |
-| BareMetal.com inc | 361 | 29.16% | 4 | 11531.3 |
-| Webnames.ca Inc. | 50 | 4.04% | 4 | 101037.1 |
-| Register.ca Inc. | 47 | 3.8% | 4 | 3050.8 |
-| Grape Inc. | 24 | 1.94% | 4 | 2823.2 |
-| 8648255 CANADA LTD. O/A Dynadot LLC | 24 | 1.94% | 4 | 83908.2 |
-| MyID.ca INC. | 22 | 1.78% | 3 | 23989.9 |
-| FastWebServer Internet Services Inc. | 2 | 0.16% | 2 | 2589 |
-| DomainePlus.com (3612040 CANADA inc.) | 2 | 0.16% | 1 | 813.5 |
-| PlanetHoster | 1 | 0.08% | 1 | 622 |
-| Namespro Solutions Inc. | 1 | 0.08% | 1 | 27116 |
+| WHC Online Solutions Inc. | 923 | 56.49% | 5 | 12371.5 |
+| BareMetal.com inc | 486 | 29.74% | 5 | 12837.1 |
+| Register.ca Inc. | 60 | 3.67% | 5 | 3610.5 |
+| Webnames.ca Inc. | 57 | 3.49% | 5 | 90809.3 |
+| Grape Inc. | 42 | 2.57% | 5 | 3172.9 |
+| 8648255 CANADA LTD. O/A Dynadot LLC | 31 | 1.9% | 5 | 79806.9 |
+| MyID.ca INC. | 23 | 1.41% | 4 | 18132.2 |
+| Namespro Solutions Inc. | 6 | 0.37% | 2 | 87393.6 |
+| FastWebServer Internet Services Inc. | 3 | 0.18% | 3 | 1890 |
+| DomainePlus.com (3612040 CANADA inc.) | 2 | 0.12% | 1 | 813.5 |
+| PlanetHoster | 1 | 0.06% | 1 | 622 |
 
 
 ---
